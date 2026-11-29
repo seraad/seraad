@@ -12,3 +12,4 @@
 | duster-ustten-katman.jpg | [Dacia basın sitesi – More Duster still Duster (2024)](https://media.dacia.com/more-duster-still-duster-2/?lang=eng); plaka ve ızgara logosu sadeleştirildi, kaputa katmanlar eklendi | © Dacia, basın görseli |
 | duster-kullanici.png / duster-kaput-zoom.png | Kullanıcının gönderdiği Renault Duster görseli; arka plan çıkarıldı, kaputa katmanlar eklendi | Kullanıcı tarafından sağlandı |
 | boreal-tavan.jpg | Kullanıcının gönderdiği Renault Boreal tavan görseli | Kullanıcı tarafından sağlandı |
+| boyahane-robot.jpg | Kullanıcının gönderdiği boyahane robot hattı görseli (2x büyütüldü) | Kullanıcı tarafından sağlandı |
