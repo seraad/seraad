@@ -13,3 +13,4 @@
 | duster-kullanici.png / duster-kaput-zoom.png | Kullanıcının gönderdiği Renault Duster görseli; arka plan çıkarıldı, kaputa katmanlar eklendi | Kullanıcı tarafından sağlandı |
 | boreal-tavan.jpg | Kullanıcının gönderdiği Renault Boreal tavan görseli | Kullanıcı tarafından sağlandı |
 | boyahane-robot.jpg | Kullanıcının gönderdiği boyahane robot hattı görseli (2x büyütüldü) | Kullanıcı tarafından sağlandı |
+| cars4.png / booth.png | Kullanıcının gönderdiği 4 model görseli ve örnek tasarımdaki boya kabini (yazısız kısmı kırpılıp büyütüldü) | Kullanıcı tarafından sağlandı |
